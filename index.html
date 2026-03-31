@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="favicon.ico" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#0f172a" />
+    <title>Gráfico de Temperaturas</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>🌡️ Monitor de Temperatura</h1>
+
+      <div class="card">
+        <p>Temperatura atual</p>
+        <h2><span id="temperatura"></span>°C</h2>
+      </div>
+
+      <div class="grafico-container">
+        <canvas id="grafico"></canvas>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* container principal */
+.container {
+  width: 90%;
+  max-width: 800px;
+  text-align: center;
+}
+
+/* título */
+h1 {
+  margin-bottom: 20px;
+}
+
+/* card da temperatura */
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.card p {
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.card h2 {
+  font-size: 40px;
+  margin-top: 10px;
+  color: #38bdf8;
+}
+
+/* gráfico */
+.grafico-container {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 16px;
+}
